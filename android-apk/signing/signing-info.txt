@@ -1,0 +1,15 @@
+CARDIA Heart Atlas — Android signing key
+=========================================
+
+Keystore: cardia-release.keystore
+Store type: PKCS12
+Alias: cardia
+Password: 5ac382379b4ac1a1d6fc4e2ff1a079d4
+
+IMPORTANT
+- Keep this folder private. Anyone with this keystore and password can sign
+  updates that Android will treat as the same app.
+- Keep the exact same key for all future versions of this APK. If you lose it,
+  you cannot update an installed copy in place; users would have to uninstall
+  and reinstall.
+- This is a self-signed personal-app key, not a Google Play signing key.
