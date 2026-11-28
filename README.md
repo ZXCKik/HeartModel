@@ -2,6 +2,8 @@
 
 一个为手机与微信内置浏览器设计的交互式三维心脏解剖页。模型使用开放授权的真实解剖网格，配合实时 PBR 材质、四腔剖面、瓣膜开合、心动周期与血液流动演示。
 
+本项目相关内容已上传至 http://modeldisplay.site/
+
 ![页面预览](preview.png)
 
 ## 功能
@@ -50,30 +52,6 @@ npm run build
 npm run preview
 ```
 
-构建产物位于 `dist/`，可直接上传到任何静态托管。
-
-### 在手机上 / 微信里打开
-
-微信不能直接打开本地文件；需要一个可访问的 HTTP(S) 地址。
-
-**同一 Wi-Fi 内测（无需公网部署）**
-
-1. Windows 双击 `start-wechat.bat`，或执行：
-
-   ```bash
-   npm install
-   npm run build
-   npm run preview
-   ```
-
-2. 终端会显示 `Network: http://192.168.x.x:4173/` 之类的地址。
-3. 手机与电脑连接同一 Wi-Fi，在微信里打开该地址。首次运行时 Windows 防火墙可能询问是否允许 Node.js 访问局域网，请选择允许。
-
-**公开发布（推荐用于分享到微信）**
-
-将 `dist/` 整个目录上传至任意静态托管，例如 Netlify、Vercel、Cloudflare Pages、GitHub Pages、腾讯云 COS / 静态网站托管等，并使用 HTTPS 地址分享。无需后端服务。
-
-注意：必须上传整个 `dist/`（包含 `models/heart.glb` 与 `licenses.txt`），并确保托管服务以正确路径提供 `models/heart.glb`。
 
 ## 交互说明
 
